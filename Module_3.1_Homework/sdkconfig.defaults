@@ -1,0 +1,2 @@
+# Логи також у вбудований USB (порт USB / usbmodem), не лише в UART0
+CONFIG_ESP_CONSOLE_SECONDARY_USB_SERIAL_JTAG=y
