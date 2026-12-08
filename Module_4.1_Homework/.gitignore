@@ -1,0 +1,4 @@
+# Збірка STM32 (STM32CubeIDE / CMake)
+STM32/Debug/
+STM32/Release/
+STM32/build/
